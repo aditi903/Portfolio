@@ -902,8 +902,7 @@
     /*  MOBILE  */
     @media (max-width: 768px) {
       nav { padding: 16px 24px; }
-      .nav-links { gap: 20px; }
-      .nav-links a { font-size: 0.75rem; }
+      .nav-links { display: none; }
 
       #hero { padding: 0 24px; }
       .hero-name { font-size: clamp(3.2rem, 14vw, 5rem); }
@@ -920,8 +919,25 @@
 
       #projects { padding: 80px 0; }
       .projects-header { padding: 0 24px; }
-      .projects-scroll-wrap { padding: 0 24px 24px; }
-      .project-card { width: 320px; }
+      .projects-header > span { display: none; }
+      .projects-scroll-wrap {
+        overflow: visible;
+        padding: 0 24px;
+      }
+      .projects-row {
+        width: 100%;
+        flex-direction: column;
+        gap: 20px;
+      }
+      .project-card {
+        width: 100%;
+        cursor: auto;
+      }
+      .project-card:hover,
+      .project-card:nth-child(even):hover {
+        transform: none;
+        box-shadow: none;
+      }
 
       #skills { padding: 80px 24px; }
       .skills-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -1137,7 +1153,16 @@
     <div class="projects-scroll-wrap">
       <div class="projects-row">
         <div class="project-card card-1 reveal">
-          <div class="card-header"><div class="card-num">01</div><div class="card-emoji">AI</div></div>
+          <div class="card-header"><div class="card-num">01</div><div class="card-emoji">SQL</div></div>
+          <div class="card-body">
+            <h3 class="card-title">Natural Language to Query Language</h3>
+            <p class="card-desc">Winner project at Sepathon, JPMorgan Chase &amp; Co. Hackathon. Engineered an end-to-end natural language to SQL system using Vanna AI and BERT embeddings, saving around 15 developer hours per month.</p>
+            <div class="card-tags"><span class="card-tag">Vanna AI</span><span class="card-tag">BERT</span><span class="card-tag">ChromaDB</span><span class="card-tag">Vector Search</span><span class="card-tag">SQL</span></div>
+          </div>
+        </div>
+
+        <div class="project-card card-2 reveal" style="transition-delay:0.1s">
+          <div class="card-header"><div class="card-num">02</div><div class="card-emoji">AI</div></div>
           <div class="card-body">
             <h3 class="card-title">Legal Query Intent Detection</h3>
             <p class="card-desc">Research system that classifies legal queries and generates Cypher queries for a Neo4j legal property graph, enabling retrieval across 9,377 Supreme Court cases with an F1 score of 0.89.</p>
@@ -1145,8 +1170,8 @@
           </div>
         </div>
 
-        <div class="project-card card-2 reveal" style="transition-delay:0.1s">
-          <div class="card-header"><div class="card-num">02</div><div class="card-emoji">ML</div></div>
+        <div class="project-card card-3 reveal" style="transition-delay:0.2s">
+          <div class="card-header"><div class="card-num">03</div><div class="card-emoji">ML</div></div>
           <div class="card-body">
             <h3 class="card-title">Spam or Ham Detection</h3>
             <p class="card-desc">Machine learning classifiers for SMS spam detection using Logistic Regression, K-Nearest Neighbor, and Decision Tree models, reaching 99% accuracy with Logistic Regression on the Kaggle SMS spam collection dataset.</p>
@@ -1154,8 +1179,8 @@
           </div>
         </div>
 
-        <div class="project-card card-3 reveal" style="transition-delay:0.2s">
-          <div class="card-header"><div class="card-num">03</div><div class="card-emoji">WEB</div></div>
+        <div class="project-card card-1 reveal" style="transition-delay:0.3s">
+          <div class="card-header"><div class="card-num">04</div><div class="card-emoji">WEB</div></div>
           <div class="card-body">
             <h3 class="card-title">MediHelp for Taru Foundation</h3>
             <p class="card-desc">Tele-medication web platform created during CodeForGood to connect patients, doctors, and rural medical representatives, helping doctors manage appointments, schedules, and available time slots.</p>
@@ -1318,6 +1343,3 @@
   </script>
 </body>
 </html>
-
-
-

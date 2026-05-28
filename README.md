@@ -21,7 +21,7 @@ The portfolio highlights Aditi's background as a Software Engineer I at JPMorgan
 - Education: University of Southern California MS Computer Science, expected May 2028; NIT Surat B.Tech Computer Science and Engineering, GPA 8.48/10.
 - Experience: Software Engineer I and Software Engineer Program Intern at JPMorgan Chase & Co.
 - Research: Legal query intent detection with Neo4j, Wit AI, and Cypher query generation.
-- Projects: Legal Query Intent Detection, Spam or Ham Detection, and MediHelp Website for Taru Foundation.
+- Projects: Natural Language to Query Language, Legal Query Intent Detection, Spam or Ham Detection, and MediHelp Website for Taru Foundation.
 - Skills: Python, Java, JavaScript, SQL, React, Node.js, Spring Boot, REST APIs, Oracle DB, MongoDB, Neo4j, MySQL, AWS, Spinnaker, GitHub Actions, CI/CD, scikit-learn, NumPy, Pandas, Matplotlib, Prompt Engineering, and RAG.
 
 ## Links
